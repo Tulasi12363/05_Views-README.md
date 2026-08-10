@@ -1,0 +1,32 @@
+# Views in SAP ABAP
+
+## Objective
+
+To understand and practice different types of Views in SAP ABAP.
+
+## Concepts Practiced
+
+* Database View
+* Projection View
+* Maintenance View
+* Help View
+
+## Database View
+
+A Database View combines data from multiple related tables and displays the required fields.
+
+## Projection View
+
+A Projection View displays selected fields from a single table.
+
+## Maintenance View
+
+A Maintenance View allows users to maintain data from multiple related tables through a single maintenance interface.
+
+## Help View
+
+A Help View is used as a selection method for creating Search Helps.
+
+## Result
+
+Successfully created and practiced different types of Views in SAP ABAP.
